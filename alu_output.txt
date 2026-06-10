@@ -1,0 +1,11 @@
+VCD info: dumpfile alu.vcd opened for output.
+op=000 a= 15 b= 10 result= 25 zero=0
+op=001 a= 15 b= 10 result=  5 zero=0
+op=010 a= 15 b= 10 result= 10 zero=0
+op=011 a= 15 b= 10 result= 15 zero=0
+op=100 a= 15 b= 10 result=  5 zero=0
+op=101 a= 15 b= 10 result=240 zero=0
+op=000 a=  0 b=  0 result=  0 zero=1
+op=110 a= 12 b=  0 result= 24 zero=0
+op=111 a= 12 b=  0 result=  6 zero=0
+alu_tb.v:40: $finish called at 90000 (1ps)
